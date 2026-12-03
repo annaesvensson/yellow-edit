@@ -1,4 +1,4 @@
-# Edit 1.0.4
+# Edit 1.0.5
 
 Edit your website in a web browser. Developed by Anna Svensson.
 

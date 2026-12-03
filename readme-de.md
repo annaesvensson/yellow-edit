@@ -1,4 +1,4 @@
-# Edit 1.0.4
+# Edit 1.0.5
 
 Webseite im Webbrowser bearbeiten. Entwickelt von Anna Svensson.
 

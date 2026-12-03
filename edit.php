@@ -2,7 +2,7 @@
 // Edit extension, https://github.com/annaesvensson/yellow-edit
 
 class YellowEdit {
-    const VERSION = "1.0.4";
+    const VERSION = "1.0.5";
     public $yellow;         // access to API
     public $response;       // web response
     public $merge;          // text merge
@@ -1263,7 +1263,7 @@ class YellowEditResponse {
         $data = array_merge($data, $this->yellow->system->getSettings("", "Location"));
         if ($this->isUser()) {
             $data["coreFileSizeMax"] = $this->yellow->toolbox->getNumberBytes(ini_get("upload_max_filesize"));
-            $data["coreProductRelease"] = "Datenstrom Yellow ".YellowCore::RELEASE;
+            $data["coreProductRelease"] = "Yellow ".YellowCore::RELEASE;
             $data["coreExtensions"] = array();
             foreach ($this->yellow->extension->data as $key=>$value) {
                 $data["coreExtensions"][$key] = $value["class"];
