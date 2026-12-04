@@ -283,18 +283,7 @@ EUPL version.
 At the start of each source code file is a link to a website where the licence 
 can be found. For example:
 
-    Datenstrom Yellow, https://datenstrom.se/yellow/
-
-If you modify source code files, you must keep the original links and licenses. 
-For example: 
-
-    Coffeepress Black, https://git-hosting-platform/coffeepress/black/
-    Based on Datenstrom Yellow, https://datenstrom.se/yellow/
+    Example extension, https://git-hosting-platform/annaesvensson/yellow-example
 
 The source code of this software is licensed under the EUPL version 1.2 — only 
-under this version — and without the compatibility clause mentioned above, unless 
-stated otherwise. The source code of this software has been made available as 
-open source and therefore must not be used a) in proprietary source code and b) 
-in proprietary language models, unless stated otherwise.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
+under this version — unless stated otherwise.
