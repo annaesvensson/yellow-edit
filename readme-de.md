@@ -1,6 +1,6 @@
 # Edit 1.0.5
 
-Webseite im Webbrowser bearbeiten. Entwickelt von Anna Svensson.
+Webseite im Webbrowser bearbeiten. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -18,19 +18,19 @@ Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](htt
 
 Die erste Möglichkeit besteht darin, ein Benutzerkonto im Webbrowser zu erstellen. Gehe zur Anmeldeseite. Du kannst ein Benutzerkonto erstellen und dein Kennwort wiederherstellen. Der Webmaster muss neue Benutzerkonten genehmigen. Die E-Mail des Webmasters wird in der Datei `system/extensions/yellow-system.ini` festgelegt.
 
-Die zweite Möglichkeit besteht darin, ein Benutzerkonto in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) zu erstellen. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php user add` gefolgt von E-Mail und Kennwort. Alle Benutzerkonten werden in der Datei `system/extensions/yellow-user.ini` gespeichert.
+Die zweite Möglichkeit besteht darin, ein Benutzerkonto in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt) zu erstellen. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php user add` gefolgt von E-Mail und Kennwort. Alle Benutzerkonten werden in der Datei `system/extensions/yellow-user.ini` gespeichert.
 
 ## Wie man ein Benutzerkonto ändert
 
 Die erste Möglichkeit besteht darin, ein Benutzerkonto im Webbrowser zu ändern. Melde dich mit deinem Benutzerkonto an. Gehe in die Einstellungen. Du kannst deine E-Mail und dein Kennwort ändern. Falls du dein Kennwort vergessen hast, kannst du es auf der Anmeldeseite wiederherstellen. Nachdem du bestätigt hast dass du dein Benutzerkonto ändern möchtest, werden die Änderungen gespeichert.
 
-Die zweite Möglichkeit besteht darin, ein Benutzerkonto in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) zu ändern. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php user change` gefolgt von E-Mail und Kennwort. Alle Benutzerkonten werden in der Datei `system/extensions/yellow-user.ini` gespeichert.
+Die zweite Möglichkeit besteht darin, ein Benutzerkonto in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt) zu ändern. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php user change` gefolgt von E-Mail und Kennwort. Alle Benutzerkonten werden in der Datei `system/extensions/yellow-user.ini` gespeichert.
 
 ## Wie man ein Benutzerkonto löscht
 
 Die erste Möglichkeit besteht darin, ein Benutzerkonto im Webbrowser zu löschen. Melde dich mit deinem Benutzerkonto an. Gehe in die Einstellungen. Du kannst dein eigenes Benutzerkonto löschen. Nachdem du bestätigt hast dass du dein Benutzerkonto wirklich löschen möchtest, erhältst du eine abschließende Nachricht und das Benutzerkonto wird entfernt.
 
-Die zweite Möglichkeit besteht darin, ein Benutzerkonto in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) zu löschen. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php user remove` gefolgt von E-Mail. Alle Benutzerkonten werden in der Datei `system/extensions/yellow-user.ini` gespeichert.
+Die zweite Möglichkeit besteht darin, ein Benutzerkonto in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt) zu löschen. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php user remove` gefolgt von E-Mail. Alle Benutzerkonten werden in der Datei `system/extensions/yellow-user.ini` gespeichert.
 
 ## Wie man ein Benutzerkonto beschränkt
 
