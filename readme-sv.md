@@ -1,4 +1,4 @@
-# Edit 1.0.5
+# Edit 1.0.6
 
 Redigera din webbplats i en webbläsare. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
@@ -75,6 +75,13 @@ Innehållsfil med redigerings-förkortning:
     quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
     
     [edit - Du kan redigera den här sidan].
+
+Innehållsfil för sidfoten med redigerings-förkortning:
+
+    ---
+    Title: Page footer
+    ---
+    Copyright © Webbplats. [edit].
 
 Konfigurera ett användarkonto med maximala användarrättigheter:
 
@@ -297,6 +304,7 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 `content/shared/page-new-default.md` = innehållsfil för ny sida  
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida  
 `content/shared/page-new-blog.md` = innehållsfil för ny bloggsida  
+`content/shared/footer.md` = innehållsfil för sidfoten  
 
 ## Tack
 

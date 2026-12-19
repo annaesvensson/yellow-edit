@@ -1,4 +1,4 @@
-# Edit 1.0.5
+# Edit 1.0.6
 
 Webseite im Webbrowser bearbeiten. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
@@ -75,6 +75,13 @@ Inhaltsdatei mit Bearbeitungs-Abkürzung:
     quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
     
     [edit - Du kannst diese Seite bearbeiten].
+
+Inhaltsdatei für Fußzeile mit Bearbeitungs-Abkürzung:
+
+    ---
+    Title: Page footer
+    ---
+    Copyright © Webseite. [edit].
 
 Ein Benutzerkonto mit maximalen Zugriffsrechten ausstatten:
 
@@ -297,6 +304,7 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `content/shared/page-new-default.md` = Inhaltsdatei für neue Seite  
 `content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite  
 `content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite  
+`content/shared/footer.md` = Inhaltsdatei für Fußzeile  
 
 ## Danksagung
 

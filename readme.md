@@ -1,4 +1,4 @@
-# Edit 1.0.5
+# Edit 1.0.6
 
 Edit your website in a web browser. Extension for Yellow. Developed by Anna Svensson.
 
@@ -75,6 +75,13 @@ Content file with edit shortcut:
     quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 
     [edit - You can edit this page].
+
+Content file for page footer with edit shortcut:
+
+    ---
+    Title: Page footer
+    ---
+    Copyright © Website. [edit].
 
 Configuring a user account with maximum user access rights:
 
@@ -297,6 +304,7 @@ The following settings can be configured in file `system/extensions/yellow-syste
 `content/shared/page-new-default.md` = content file for new page  
 `content/shared/page-new-wiki.md` = content file for new wiki page  
 `content/shared/page-new-blog.md` = content file for new blog page  
+`content/shared/footer.md` = content file for page footer  
 
 ## Acknowledgements
 

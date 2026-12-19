@@ -2,7 +2,7 @@
 // Edit extension, https://github.com/annaesvensson/yellow-edit
 
 class YellowEdit {
-    const VERSION = "1.0.5";
+    const VERSION = "1.0.6";
     public $yellow;         // access to API
     public $response;       // web response
     public $merge;          // text merge
@@ -101,11 +101,11 @@ class YellowEdit {
     public function onParseContentElement($page, $name, $text, $attributes, $type) {
         $output = null;
         if ($name=="edit" && $type=="inline") {
-            list($target, $description) = $this->yellow->toolbox->getTextList($text, " ", 2);
+            list($target, $label) = $this->yellow->toolbox->getTextList($text, " ", 2);
             if (is_string_empty($target) || $target=="-") $target = "main";
-            if (is_string_empty($description)) $description = ucfirst($name);
+            if (is_string_empty($label)) $label = $this->yellow->language->getText("editDefaultLabel");
             $pageTarget = $target=="main" ? $page->getPage("main") : $page->getPage("main")->getPage($target);
-            $output = "<a href=\"".$pageTarget->get("editPageUrl")."\">".htmlspecialchars($description)."</a>";
+            $output = "<a href=\"".$pageTarget->get("editPageUrl")."\">".htmlspecialchars($label)."</a>";
         }
         return $output;
     }
