@@ -79,7 +79,7 @@ Innehållsfil med redigerings-förkortning:
 Innehållsfil för sidfoten med redigerings-förkortning:
 
     ---
-    Title: Page footer
+    Title: Sidfot
     ---
     Copyright © Webbplats. [edit].
 
@@ -301,10 +301,12 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 <a id="inställningar-files"></a>Följande filer kan anpassas:
 
+`content/1-home/page.md` = innehållsfil för hemsidan  
+`content/shared/page-error-404.md` = innehållsfil för felsidan  
+`content/shared/page-footer.md` = innehållsfil för sidfoten  
 `content/shared/page-new-default.md` = innehållsfil för ny sida  
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida  
 `content/shared/page-new-blog.md` = innehållsfil för ny bloggsida  
-`content/shared/footer.md` = innehållsfil för sidfoten  
 
 ## Tack
 
