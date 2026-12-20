@@ -304,9 +304,9 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `content/1-home/page.md` = Inhaltsdatei für die Startseite  
 `content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
 `content/shared/page-footer.md` = Inhaltsdatei für Fußzeile  
-`content/shared/page-new-default.md` = Inhaltsdatei für neue Seite  
-`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite  
-`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite  
+`content/shared/page-new-default.md` = Inhaltsdatei für neue Seite im Webbrowser  
+`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite im Webbrowser  
+`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite im Webbrowser  
 
 ## Danksagung
 
