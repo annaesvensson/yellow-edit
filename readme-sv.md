@@ -303,7 +303,7 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
-`content/shared/page-footer.md` = innehållsfil för sidfoten  
+`content/shared/page-footer-default.md` = innehållsfil för sidfoten  
 `content/shared/page-new-default.md` = innehållsfil för ny sida i webbläsaren  
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida i webbläsaren  
 `content/shared/page-new-blog.md` = innehållsfil för ny bloggsida i webbläsaren  
