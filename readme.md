@@ -134,7 +134,7 @@ Modified: 2000-01-01 13:37:00
 Status: active
 ```
 
-Configuring different upload locations in the settings:
+Configuring different upload locations in the system settings:
 
 ```
 EditUploadNewLocation: /media/@group/@filename
@@ -143,7 +143,7 @@ EditUploadNewLocation: /media/@group/@folder/@filename
 EditUploadNewLocation: /media/uploads/@filename
 ```
 
-Configuring different toolbar buttons in the settings:
+Configuring different toolbar buttons in the system settings:
 
 ```
 EditToolbarButtons: auto 

@@ -134,7 +134,7 @@ Modified: 2000-01-01 13:37:00
 Status: active
 ```
 
-Konfigurera olika uppladdningsplatser i inställningar:
+Konfigurera olika uppladdningsplatser i systeminställningar:
 
 ```
 EditUploadNewLocation: /media/@group/@filename
@@ -143,7 +143,7 @@ EditUploadNewLocation: /media/@group/@folder/@filename
 EditUploadNewLocation: /media/uploads/@filename
 ```
 
-Konfigurera olika verktygsfältknappar i inställningar:
+Konfigurera olika verktygsfältknappar i systeminställningar:
 
 ```
 EditToolbarButtons: auto 

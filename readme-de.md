@@ -134,7 +134,7 @@ Modified: 2000-01-01 13:37:00
 Status: active
 ```
 
-Verschiedene Orte zum Hochladen in den Einstellungen festlegen:
+Verschiedene Orte zum Hochladen in den Systemeinstellungen festlegen:
 
 ```
 EditUploadNewLocation: /media/@group/@filename
@@ -143,7 +143,7 @@ EditUploadNewLocation: /media/@group/@folder/@filename
 EditUploadNewLocation: /media/uploads/@filename
 ```
 
-Verschiedene Symbolleistenschaltflächen in den Einstellungen festlegen:
+Verschiedene Symbolleistenschaltflächen in den Systemeinstellungen festlegen:
 
 ```
 EditToolbarButtons: auto 
