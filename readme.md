@@ -148,7 +148,7 @@ Configuring different toolbar buttons in the system settings:
 ```
 EditToolbarButtons: auto 
 EditToolbarButtons: format, bold, italic, strikethrough, code, separator, list, link, file, undo, redo
-EditToolbarButtons: format, bold, italic, separator, quote, code, link, file, emoji, separator, help
+EditToolbarButtons: format, bold, italic, separator, quote, code, link, file, icon, separator, help
 EditToolbarButtons: bold, italic, h1, h2, h3, code, quote, ul, ol, tl, link, file, preview, help
 ```
 
@@ -255,7 +255,6 @@ The following settings can be configured in file `system/extensions/yellow-syste
 `tl` = task list  
 `link` = link  
 `file` = file dialog to upload media files  
-`emoji` = emoji dialog, [requires emoji extension](https://github.com/annaesvensson/yellow-emoji)  
 `icon` = icon dialog, [requires icon extension](https://github.com/annaesvensson/yellow-icon)  
 `status` = page status  
 `undo` = undo  

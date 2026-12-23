@@ -148,7 +148,7 @@ Konfigurera olika verktygsfältknappar i systeminställningar:
 ```
 EditToolbarButtons: auto 
 EditToolbarButtons: format, bold, italic, strikethrough, code, separator, list, link, file, undo, redo
-EditToolbarButtons: format, bold, italic, separator, quote, code, link, file, emoji, separator, help
+EditToolbarButtons: format, bold, italic, separator, quote, code, link, file, icon, separator, help
 EditToolbarButtons: bold, italic, h1, h2, h3, code, quote, ul, ol, tl, link, file, preview, help
 ```
 
@@ -255,7 +255,6 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 `tl` = uppgiftslista  
 `link` = länk  
 `file` = fil-dialog för att ladda upp mediafiler  
-`emoji` = emoji-dialog, [kräver emoji-tillägg](https://github.com/annaesvensson/yellow-emoji/tree/main/readme-sv.md)  
 `icon` = ikon-dialog, [kräver icon-tillägg](https://github.com/annaesvensson/yellow-icon/tree/main/readme-sv.md)  
 `status` = sidans status  
 `undo` = ångra  

@@ -148,7 +148,7 @@ Verschiedene Symbolleistenschaltflächen in den Systemeinstellungen festlegen:
 ```
 EditToolbarButtons: auto 
 EditToolbarButtons: format, bold, italic, strikethrough, code, separator, list, link, file, undo, redo
-EditToolbarButtons: format, bold, italic, separator, quote, code, link, file, emoji, separator, help
+EditToolbarButtons: format, bold, italic, separator, quote, code, link, file, icon, separator, help
 EditToolbarButtons: bold, italic, h1, h2, h3, code, quote, ul, ol, tl, link, file, preview, help
 ```
 
@@ -255,7 +255,6 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `tl` = Aufgabenliste  
 `link` = Link  
 `file` = Datei-Dialog um Mediendateien hochzuladen  
-`emoji` = Emoji-Dialog, [erfordert Emoji-Erweiterung](https://github.com/annaesvensson/yellow-emoji/tree/main/readme-de.md)  
 `icon` = Icon-Dialog, [erfordert Icon-Erweiterung](https://github.com/annaesvensson/yellow-icon/tree/main/readme-de.md)  
 `status` = Status der Seite  
 `undo` = Rückgängig  
